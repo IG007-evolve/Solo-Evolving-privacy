@@ -16,67 +16,122 @@
     h1, h2 {
       color: #111;
     }
+    h3 {
+      margin-bottom: 4px;
+    }
+    .note {
+      background: #f3f4f6;
+      border-left: 4px solid #6366f1;
+      padding: 10px 14px;
+    }
   </style>
 </head>
 <body>
 
 <h1>Privacy Policy – Solo-Evolving</h1>
-<p><strong>Last updated:</strong> 25 March 2026</p>
+<p><strong>Last updated:</strong> 23 December 2026</p>
 
-<p>Solo-Evolving (“the App”) is a gamified self-improvement application designed to help users improve fitness, career skills, discipline, and personal consistency through structured daily tasks.</p>
+<p>Solo-Evolving (“the App”, “we”) is a gamified self-improvement app. You complete daily quests across areas of your life, earn XP, and level up. This policy explains what data the App collects, why, where it goes, and the choices you have.</p>
 
-<h2>1. Information We Collect</h2>
-<p>We collect only the information necessary to provide core app functionality.</p>
+<p class="note"><strong>In short:</strong> we collect what the game needs to work. We do not sell your data, we do not show ads, and we do not use your data for advertising. In Hardcore Mode, your visit history stays on your phone and only the totals needed to verify a quest are uploaded.</p>
 
-<h3>a. Personal Information</h3>
+<h2>1. Information we collect</h2>
+
+<h3>a. Account information</h3>
 <ul>
-  <li>Email address (used for account creation and authentication, including via Google or Apple login if you choose to use those options)</li>
+  <li><strong>Email address</strong>, if you sign up with email.</li>
+  <li><strong>Google account details</strong> (email address, name and profile picture), if you sign in with Google.</li>
+  <li><strong>Guest accounts</strong> have no email. Your progress is tied to an anonymous ID on this device until you add an email.</li>
+  <li><strong>Username</strong> that you choose, plus the pillars, difficulty and mode you pick during setup.</li>
 </ul>
 
-<h3>b. App Activity Data</h3>
+<h3>b. Game and activity data</h3>
 <ul>
-  <li>Quest progress, task completion, XP, levels, stats, streaks, and inventory</li>
+  <li>Daily quests, task completion, XP, level, stats, streaks, penalties, items, titles and trophies.</li>
+  <li>Your goals, tasks and logs in Sandbox Mode.</li>
+  <li>Your daily reminder time and, if you tell us, how you heard about the App.</li>
 </ul>
 
-<h3>c. Device & Technical Data</h3>
+<h3>c. Public profile</h3>
+<p>Your <strong>username, level, XP, stats and equipped title</strong> are visible to other users on the leaderboards and in the daily Hall of Fame. Other users can share images of these boards, which include the usernames shown on them. You can turn off <strong>“Show me on public boards”</strong> in Settings. Other users will then see you as “Hidden Hunter”, including in shared images.</p>
+
+<h3>d. Hardcore Mode (optional)</h3>
+<p>Hardcore Mode verifies quests with your phone. It only collects the data below if you turn it on and grant the matching permission.</p>
 <ul>
-  <li>Device type, OS version, app version, crash logs</li>
+  <li><strong>Location (precise, including in the background).</strong> Used to count the time you spend at the places you pin (gym, library, park, pool), even when the App is closed. The <em>coordinates of the places you pin</em> are saved to your account. Your <em>visit history stays on your phone</em>; only the minutes spent at a pinned place are uploaded when a quest is verified. We use Google Maps to help you pick a place on a map.</li>
+  <li><strong>Health Connect (read-only): steps and sleep.</strong> Used to verify walking and sleep quests. Only the totals a quest needs (for example, a step count or hours slept) are uploaded with the verification. We never write to Health Connect.</li>
+  <li><strong>Camera.</strong> Used only to scan the Wake Gate barcode you choose. No photos or video are taken or stored. The barcode value is saved so the App can recognise it.</li>
+  <li><strong>Motion and light sensors.</strong> Used on your phone to count push-ups and check focus sessions. Sensor readings are not uploaded.</li>
+  <li><strong>GitHub and LeetCode usernames</strong>, if you link them. The App reads your <em>public</em> GitHub activity and LeetCode profile to verify coding quests. We don't ask for passwords or access to private data.</li>
+  <li><strong>Journal tasks.</strong> What you write stays on your phone. Only the word count is uploaded.</li>
+</ul>
+<p><strong>Health Connect:</strong> The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements. Health Connect data is used only to verify your quests. It is never used for advertising, never sold, and never shared with third parties except as needed to run this feature.</p>
+
+<h3>e. Feedback</h3>
+<p>If you send feedback from the App, we store your message along with your app version, platform, mode and level so we can understand and fix the issue.</p>
+
+<h3>f. Device, diagnostics and usage</h3>
+<ul>
+  <li>Device type, operating system version and app version.</li>
+  <li>Crash reports and error diagnostics, through Sentry.</li>
+  <li>App usage events (for example, screens opened, quests completed, onboarding steps), through PostHog, to understand which features work and improve the App. These are linked to your account ID, not to your name or email.</li>
 </ul>
 
-<h2>2. How We Use Your Information</h2>
-<p>Your data is used to operate the app, generate quests, track progression, enforce game mechanics, and improve stability. We may use anonymized, aggregated data to improve the app.</p>
+<h3>g. Notifications</h3>
+<p>Reminders are scheduled on your phone. You can turn notifications off at any time in your phone's settings.</p>
 
-<h2>3. Data Storage & Security</h2>
-<p>All data is stored securely using industry-standard cloud infrastructure and encrypted in transit.</p>
+<h2>2. How we use your information</h2>
+<ul>
+  <li>To create and run your account and sign you in.</li>
+  <li>To generate quests, verify Hardcore quests, track progress, and run game rules such as XP, rewards, penalties and streaks.</li>
+  <li>To show leaderboards and the Hall of Fame.</li>
+  <li>To send the reminders you choose.</li>
+  <li>To fix bugs, prevent cheating and abuse, and improve the App.</li>
+</ul>
+<p>We do not use your data for advertising, and we do not sell it or use it to build advertising profiles.</p>
 
-<h2>4. Data Sharing</h2>
-<p>We do not sell or share personal data with third parties. Data is only processed by trusted services required for app functionality (such as authentication and cloud storage providers).</p>
+<h2>3. Who processes your data</h2>
+<p>We don't sell or rent your personal data. These service providers process it only to run the App:</p>
+<ul>
+  <li><strong>Supabase</strong>: database, authentication and server functions (cloud hosting).</li>
+  <li><strong>Google</strong>: Google sign-in, Google Maps (place picker), and Health Connect, which runs on your device.</li>
+  <li><strong>Sentry</strong>: crash and error reporting.</li>
+  <li><strong>PostHog</strong>: app usage analytics.</li>
+  <li><strong>Expo</strong>: app updates delivered over the air.</li>
+  <li><strong>GitHub and LeetCode</strong>: only your public profile is read, when you link it.</li>
+</ul>
+<p>We may disclose information if the law requires it.</p>
 
-<h2>5. User Control & Data Deletion</h2>
-<p>
-  <strong>In-app deletion:</strong> You can permanently delete your account and all associated data directly from within the app:<br>
-  1. Open the Solo-Evolving app.<br>
-  2. Go to the Settings screen.<br>
-  3. Tap “Delete Account” and confirm.<br>
-  Your account and all data will be deleted immediately and cannot be recovered.
-</p>
-<p>
-  <strong>By email:</strong> If you are unable to delete your account from within the app, please email us at <a href="mailto:indra.gandhi9099@gmail.com">indra.gandhi9099@gmail.com</a> with your account details and deletion request.
-</p>
+<h2>4. Storage and security</h2>
+<p>Data is stored with our cloud providers and encrypted in transit (HTTPS). Access is restricted. Account data is protected by row-level security, so each user can only read and change their own records. Leaderboards only show the public fields described above. No system is perfectly secure, but we take reasonable measures to protect your information.</p>
 
-<h2>6. Data Retention</h2>
-<p>We retain your data only as long as your account is active. When you delete your account, all personal data is permanently erased from our systems.</p>
+<h2>5. Retention and deletion</h2>
+<ul>
+  <li>We keep your data while your account is active.</li>
+  <li><strong>Delete in the App:</strong> Settings → Delete Account. Your account and associated data are permanently deleted immediately and cannot be recovered.</li>
+  <li><strong>Delete without the App:</strong> follow the steps at <a href="delete-account.html">delete-account.html</a>, or email <a href="mailto:evolve.test.platform@gmail.com">evolve.test.platform@gmail.com</a>.</li>
+  <li>Data kept only on your phone (visit history, journal text, local settings) is removed when you uninstall the App.</li>
+  <li>Crash reports and analytics events are kept by Sentry and PostHog for a limited period under their retention settings.</li>
+</ul>
 
-<h2>7. Children’s Privacy</h2>
-<p>This app is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
+<h2>6. Your choices and rights</h2>
+<ul>
+  <li><strong>Access and export:</strong> Settings → Export My Data.</li>
+  <li><strong>Correct:</strong> change your username, pillars, mode and reminders in the App.</li>
+  <li><strong>Hide from public boards:</strong> Settings → Show me on public boards.</li>
+  <li><strong>Withdraw permissions:</strong> turn off location, Health Connect, camera or notifications at any time in your phone's settings or in Health Connect. Hardcore quests that need them will stop verifying.</li>
+  <li><strong>Delete:</strong> see section 5.</li>
+</ul>
+<p>Depending on where you live (for example, under India's Digital Personal Data Protection Act or the EU/UK GDPR), you may have further rights, such as to access, correct, erase or object to the processing of your data, and to complain to a data protection authority. To exercise them, or to raise a grievance, contact us at the address below. We aim to respond within 30 days.</p>
 
-<h2>8. Policy Updates</h2>
-<p>This policy may be updated. Changes will be reflected on this page with a new “Last updated” date.</p>
+<h2>7. Children</h2>
+<p>The App is not intended for anyone under <strong>16</strong>. We do not knowingly collect personal data from children. If you believe a child has given us data, contact us and we will delete it.</p>
 
-<h2>9. Contact</h2>
-<p>If you have questions, contact:<br>
-<strong>Email:</strong> <a href="mailto:evolve.test.platform@gmail.com">evolve.test.platform@gmail.com</a>
-</p>
+<h2>8. Changes to this policy</h2>
+<p>We may update this policy. Changes will appear on this page with a new “Last updated” date. If a change is significant, we will also tell you in the App.</p>
+
+<h2>9. Contact and grievances</h2>
+<p>Email: <a href="mailto:evolve.test.platform@gmail.com">evolve.test.platform@gmail.com</a></p>
 
 </body>
 </html>
